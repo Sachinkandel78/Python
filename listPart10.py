@@ -26,3 +26,4 @@ print(list1)
 "nothind addd"
 'norvex cloud'
 'result'
+'django finish
