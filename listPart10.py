@@ -27,3 +27,4 @@ print(list1)
 'norvex cloud'
 'result'
 'django finish
+'tour'
