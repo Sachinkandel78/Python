@@ -29,3 +29,4 @@ print(list1)
 'django finish
 'tour'
 'audit'
+'cricket'
