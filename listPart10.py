@@ -31,3 +31,4 @@ print(list1)
 'audit'
 'cricket'
 'tour'
+'cricket'
