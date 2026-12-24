@@ -36,3 +36,4 @@ print(list1)
 'rangasala'
 'astam/lwang'
 'fb page'
+'cricket'
