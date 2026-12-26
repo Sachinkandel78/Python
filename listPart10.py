@@ -37,4 +37,5 @@ print(list1)
 'astam/lwang'
 'fb page'
 'cricket'
-'mahotsav'
+"mahotsav"
+"Picnic"
